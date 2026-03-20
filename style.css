@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.profile-card {
+    background: #fff;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    text-align: center;
+    position: relative;
+}
+
+.header {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    height: 120px;
+}
+
+.profile-img-container {
+    margin-top: -75px;
+    position: relative;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid #fff;
+    object-fit: cover;
+    background: #eee;
+}
+
+.content {
+    padding: 20px 30px 40px;
+}
+
+h1 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.tagline {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.info-item {
+    padding: 15px;
+    border-radius: 15px;
+    background: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.info-item i {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.blood i { color: #e74c3c; }
+.age i { color: #3498db; }
+
+.info-item span {
+    font-size: 12px;
+    color: #888;
+}
+
+.contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-btn {
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 12px;
+    color: #fff;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: transform 0.2s;
+}
+
+.contact-btn:active {
+    transform: scale(0.98);
+}
+
+.phone { background: #2ecc71; }
+.insta { background: #e1306c; }
+.whatsapp { background: #25d366; }
+
+.emergency-note {
+    margin-top: 25px;
+    background: #fff5f5;
+    padding: 10px;
+    border-radius: 10px;
+    border-left: 4px solid #e74c3c;
+    font-size: 13px;
+    color: #555;
+}
+
+/* Alt Orta Sabit Marka Tasarımı */
+.cetin-fixed-footer {
+    position: fixed;
+    bottom: 20px; /* Alttan boşluk */
+    left: 50%;
+    transform: translateX(-50%); /* Tam ortalamayı sağlar */
+    text-align: center;
+    z-index: 9999;
+    width: auto;
+}
+
+.footer-container {
+    background: rgba(15, 23, 42, 0.8); /* Şeffaf koyu arka plan */
+    backdrop-filter: blur(8px); /* Cam efekti */
+    padding: 10px 25px;
+    border-radius: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer-label {
+    font-size: 9px;
+    color: #94a3b8;
+    letter-spacing: 2px;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.footer-link {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.brand-main {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.brand-sub {
+    color: #3b82f6; /* Marka rengin olan mavi */
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* Üzerine gelince hafif büyüme efekti */
+.footer-container:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+    border-color: rgba(59, 130, 246, 0.5);
+}
